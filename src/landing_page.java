@@ -2360,6 +2360,7 @@ public class landing_page extends javax.swing.JFrame {
         // TODO add your handling code here:
          String studID = voterEmailTF.getText();
          String password = voterPassTF.getText();
+         String name = "sam";
          
          try{
               Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
